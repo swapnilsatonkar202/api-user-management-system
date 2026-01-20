@@ -1,3 +1,5 @@
+package tests;
+
 public class CreateUserRequest {
 
     private String name;
